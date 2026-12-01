@@ -39,6 +39,14 @@ const fr = {
     contact: "Contact",
   },
 
+  // Bandeau « réservations fermées » — affiché si BOOKING_OPEN = false (src/config.ts)
+  bookingNotice: {
+    eyebrow: "Information",
+    title: "Les réservations ne sont pas ouvertes en ce moment.",
+    // HTML — contient un lien mailto
+    body: "Si vous avez des questions, vous pouvez nous contacter par email à&nbsp;: <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>",
+  },
+
   footer: {
     title: "Refuge du Nid d'Aigle",
     tagline: "2 412 m · Massif du Mont-Blanc",
@@ -58,6 +66,7 @@ const fr = {
       eyebrow: "Géré par des passionnés · Depuis 1933",
       title: "Une halte suspendue<br><em>au seuil des glaciers.</em>", // HTML
       cta: "Réserver une nuitée",
+      ctaClosed: "Voir les tarifs", // bouton affiché tant que les réservations sont fermées
       alt: "Le Refuge du Nid d'Aigle au seuil des glaciers du Massif du Mont-Blanc",
       stats: [
         { label: "Altitude", value: "2 412 m" },

@@ -36,6 +36,13 @@ const en: Dictionary = {
     contact: "Contact",
   },
 
+  bookingNotice: {
+    eyebrow: "Information",
+    title: "Bookings are not open at the moment.",
+    // HTML — contains a mailto link
+    body: "If you have any questions, you can contact us by email at: <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>",
+  },
+
   footer: {
     title: "Refuge du Nid d'Aigle",
     tagline: "2,412 m · Mont Blanc Massif",
@@ -55,6 +62,7 @@ const en: Dictionary = {
       eyebrow: "Run by enthusiasts · Since 1933",
       title: "A halt suspended<br><em>at the edge of the glaciers.</em>", // HTML
       cta: "Book a night",
+      ctaClosed: "See rates",
       alt: "The Refuge du Nid d'Aigle at the edge of the Mont Blanc glaciers",
       stats: [
         { label: "Altitude", value: "2,412 m" },
