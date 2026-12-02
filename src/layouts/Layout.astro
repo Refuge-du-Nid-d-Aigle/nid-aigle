@@ -7,17 +7,24 @@ import { getLangFromUrl, switchLangPath } from "../i18n";
 interface Props {
   title: string;
   description?: string;
+  /** Page à exclure de l'index Google (ex. 404) : pas de canonical ni de hreflang. */
+  noindex?: boolean;
 }
 
-const { title, description = "" } = Astro.props;
+const { title, description = "", noindex = false } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 
+// URL absolues construites sur `site` (astro.config) : le site est aussi servi
+// sur *.pages.dev et sur les URL de preview. Le canonical indique à Google que
+// la seule version officielle est celle de www.niddaigle.com.
+const absolute = (path: string) => new URL(path, Astro.site).href;
+const canonical = absolute(Astro.url.pathname);
+
 // Relation entre les versions FR/EN d'une même page (SEO).
-// Chemins relatifs — passe-les en absolus le jour où `site` est défini dans astro.config.
 const alternates = [
-  { hreflang: "fr", href: switchLangPath(Astro.url, "fr") },
-  { hreflang: "en", href: switchLangPath(Astro.url, "en") },
-  { hreflang: "x-default", href: switchLangPath(Astro.url, "fr") },
+  { hreflang: "fr", href: absolute(switchLangPath(Astro.url, "fr")) },
+  { hreflang: "en", href: absolute(switchLangPath(Astro.url, "en")) },
+  { hreflang: "x-default", href: absolute(switchLangPath(Astro.url, "fr")) },
 ];
 ---
 
@@ -30,7 +37,16 @@ const alternates = [
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
 
-    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    {
+      noindex ? (
+        <meta name="robots" content="noindex" />
+      ) : (
+        <>
+          <link rel="canonical" href={canonical} />
+          {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+        </>
+      )
+    }
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
