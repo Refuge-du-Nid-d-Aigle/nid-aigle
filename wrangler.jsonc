@@ -1,0 +1,10 @@
+// Déploiement Cloudflare Workers (site 100 % statique : aucun code serveur).
+// Build : `npm run build` → Cloudflare sert le contenu de ./dist.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "nid-aigle",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}

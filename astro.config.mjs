@@ -6,7 +6,7 @@ import sitemap from "@astrojs/sitemap";
 // https://astro.build/config
 export default defineConfig({
   // URL de production. Doit correspondre au domaine principal configuré dans
-  // Vercel : c'est elle qui préfixe toutes les URL du sitemap.
+  // Cloudflare : c'est elle qui préfixe toutes les URL du sitemap.
   site: "https://www.niddaigle.com",
   // Les pages vivent dans src/pages/[lang]/ : chaque page est écrite une seule
   // fois et générée pour /fr/... et /en/... (slugs anglais communs aux 2 langues).
