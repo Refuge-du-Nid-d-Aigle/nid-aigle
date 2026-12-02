@@ -1,26 +1,46 @@
 ---
 import { getLangFromUrl, useTranslations } from "../../i18n";
 import Button from "../ui/Button.astro";
+import { booking } from "../../config";
 
-const { booking, practical } = useTranslations(getLangFromUrl(Astro.url)).tarifs;
+const lang = getLangFromUrl(Astro.url);
+const { booking: open, bookingClosed: closed, practical } = useTranslations(lang).tarifs;
+const reopening = booking.reopening?.[lang];
 ---
 
 <section
   class="grid grid-cols-1 gap-12 px-6 pt-12 md:px-[8%] lg:grid-cols-[1.4fr_1fr] lg:gap-20 lg:pt-17.5"
 >
-  <!-- Colonne réservation -->
-  <div>
-    <div class="eyebrow">{booking.eyebrow}</div>
-    <h2 class="serif mb-5 mt-3 text-h2-sm" set:html={booking.title} />
-    <p class="mb-7 max-w-135 font-sans text-[15px] leading-[1.75] text-ink">{booking.intro}</p>
-
-    <Button href={booking.ctaHref} variant="primary" size="lg" target="_blank">{booking.cta}</Button>
-
-    <p
-      class="mt-6 max-w-135 font-sans text-[13px] leading-[1.7] text-muted [&_a]:text-ink [&_a]:underline"
-      set:html={booking.fallback}
-    />
-  </div>
+  <!-- Colonne réservation : contenu différent selon booking.open (src/config.ts) -->
+  {
+    booking.open ? (
+      <div>
+        <div class="eyebrow">{open.eyebrow}</div>
+        <h2 class="serif mb-5 mt-3 text-h2-sm" set:html={open.title} />
+        <p class="mb-7 max-w-135 font-sans text-[15px] leading-[1.75] text-ink">{open.intro}</p>
+        <Button href={open.ctaHref} variant="primary" size="lg" target="_blank">
+          {open.cta}
+        </Button>
+        <p
+          class="mt-6 max-w-135 font-sans text-[13px] leading-[1.7] text-muted [&_a]:text-ink [&_a]:underline"
+          set:html={open.fallback}
+        />
+      </div>
+    ) : (
+      <div>
+        <div class="eyebrow">{closed.eyebrow}</div>
+        <h2 class="serif mb-5 mt-3 text-h2-sm" set:html={closed.title} />
+        <p class="max-w-135 font-sans text-[15px] leading-[1.75] text-ink">{closed.intro}</p>
+        {reopening && (
+          <p class="mt-4 max-w-135 font-sans text-[15px] leading-[1.75] text-ink">{reopening}</p>
+        )}
+        <p
+          class="mt-6 max-w-135 font-sans text-[13px] leading-[1.7] text-muted [&_a]:text-ink [&_a]:underline"
+          set:html={closed.contact}
+        />
+      </div>
+    )
+  }
 
   <!-- Colonne « en pratique » -->
   <aside class="flex flex-col gap-7">

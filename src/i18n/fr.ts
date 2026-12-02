@@ -6,7 +6,12 @@
  *   Elles sont signalées par un commentaire « HTML » et rendues via set:html.
  * ▸ Ce fichier définit aussi le type `Dictionary` : le fichier en.ts doit
  *   respecter exactement la même structure (sinon erreur au typecheck).
+ * ▸ L'année de saison vient de `booking.season` (src/config.ts) : ne pas l'écrire en dur.
  */
+import { booking } from "../config";
+
+const { season } = booking;
+
 const fr = {
   // Métadonnées <head> par page (SEO)
   meta: {
@@ -18,7 +23,7 @@ const fr = {
     tarifs: {
       title: "Tarifs & Réservation — Refuge du Nid d'Aigle",
       description:
-        "Tarifs et réservation en ligne pour une nuitée au Refuge du Nid d'Aigle, saison 2026.",
+        `Tarifs et réservation en ligne pour une nuitée au Refuge du Nid d'Aigle, saison ${season}.`,
     },
     contact: {
       title: "Contact & Accès — Refuge du Nid d'Aigle",
@@ -39,6 +44,14 @@ const fr = {
     contact: "Contact",
   },
 
+  // Bandeau « réservations fermées » sur l'accueil — affiché si booking.open = false (src/config.ts)
+  bookingNotice: {
+    eyebrow: "Information",
+    title: "Les réservations ne sont pas ouvertes en ce moment.",
+    // HTML — contient un lien mailto
+    body: "Si vous avez des questions, vous pouvez nous contacter par email à&nbsp;: <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>",
+  },
+
   footer: {
     title: "Refuge du Nid d'Aigle",
     tagline: "2 412 m · Massif du Mont-Blanc",
@@ -50,7 +63,7 @@ const fr = {
       { text: "Saint-Gervais-les-Bains" },
     ],
     deptLogoLabel: "Département de la Haute-Savoie",
-    copyright: "© 2026 — Bak Studio",
+    copyright: `© ${new Date().getFullYear()} — Bak Studio`,
   },
 
   home: {
@@ -58,6 +71,7 @@ const fr = {
       eyebrow: "Géré par des passionnés · Depuis 1933",
       title: "Une halte suspendue<br><em>au seuil des glaciers.</em>", // HTML
       cta: "Réserver une nuitée",
+      ctaClosed: "Voir les tarifs", // bouton affiché tant que les réservations sont fermées
       alt: "Le Refuge du Nid d'Aigle au seuil des glaciers du Massif du Mont-Blanc",
       stats: [
         { label: "Altitude", value: "2 412 m" },
@@ -90,7 +104,9 @@ const fr = {
           n: "01",
           title: "Tarifs & Réservation",
           target: "tarifs",
-          desc: "Demi-pension, nuitée simple ou pique-nique. Consultez la grille 2026 et réservez votre couchage en ligne.",
+          desc: `Demi-pension, nuitée simple ou pique-nique. Consultez la grille ${season} et réservez votre couchage en ligne.`,
+          // Affiché à la place de `desc` quand les réservations sont fermées
+          descClosed: `Demi-pension, nuitée simple ou pique-nique. Consultez la grille ${season}.`,
         },
         {
           n: "02",
@@ -110,7 +126,7 @@ const fr = {
 
   tarifs: {
     header: {
-      eyebrow: "Tarifs & Réservation · Saison 2026",
+      eyebrow: `Tarifs & Réservation · Saison ${season}`,
       title: "Tarifs &amp;<br><em>réservation</em>.", // HTML
     },
     booking: {
@@ -124,6 +140,16 @@ const fr = {
       // HTML — contient un lien mailto
       fallback:
         "S'il n'y a plus de places disponibles à la réservation en ligne, écrivez-nous à <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>.",
+    },
+    // Remplace le bloc `booking` quand les réservations sont fermées (booking.open = false)
+    bookingClosed: {
+      eyebrow: "Réservations",
+      title: "Réservations <em>fermées</em>.", // HTML
+      intro:
+        "Les réservations ne sont pas ouvertes pour le moment. Elles se font uniquement en ligne, sur la plateforme de réservation des refuges du Pays du Mont-Blanc.",
+      // HTML — contient un lien mailto
+      contact:
+        "Une question&nbsp;? Écrivez-nous à <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>.",
     },
     practical: {
       eyebrow: "À savoir",

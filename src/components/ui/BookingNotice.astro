@@ -1,0 +1,48 @@
+---
+/**
+ * Bandeau « réservations fermées », posé sur la photo du héros (accueil).
+ * Affiché uniquement si booking.open = false (voir src/config.ts).
+ * Sur la page Tarifs, c'est le bloc de réservation lui-même qui change (Reservation.astro).
+ */
+import { booking } from "../../config";
+import { getLangFromUrl, useTranslations } from "../../i18n";
+
+interface Props {
+  class?: string;
+}
+
+const { class: className = "" } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const { bookingNotice: n } = useTranslations(lang);
+const reopening = booking.reopening?.[lang];
+---
+
+{
+  !booking.open && (
+    <aside
+      aria-labelledby="booking-notice-title"
+      class:list={[
+        "flex items-start gap-3.5 rounded-2xl border border-line-strong bg-paper/90 p-4 text-ink shadow-[0_12px_30px_-12px_rgba(0,0,0,0.45)] backdrop-blur-md md:gap-5 md:p-6",
+        className,
+      ]}
+    >
+      <!-- Icône « i » -->
+      <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ink text-paper">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <circle cx="8" cy="4" r="1.2" fill="currentColor" />
+          <path d="M8 7v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </span>
+
+      <div class="flex flex-col gap-1.5">
+        <span class="eyebrow">{n.eyebrow}</span>
+        <p id="booking-notice-title" class="serif text-h4">{n.title}</p>
+        {reopening && <p class="font-sans text-[14px] leading-[1.6] text-ink">{reopening}</p>}
+        <p
+          class="font-sans text-[14px] leading-[1.6] text-muted [&_a]:text-ink [&_a]:underline"
+          set:html={n.body}
+        />
+      </div>
+    </aside>
+  )
+}
