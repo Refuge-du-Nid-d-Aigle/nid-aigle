@@ -1,0 +1,2 @@
+# Redirections HTTP servies par Cloudflare (avant les fichiers statiques).
+/ /fr/ 302
