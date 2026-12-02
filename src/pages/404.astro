@@ -1,0 +1,31 @@
+---
+/**
+ * Page 404 — générée en /404.html.
+ * Cloudflare Pages la sert (avec un vrai statut 404) pour toute URL inconnue.
+ * Sans elle, Pages renverrait la page d'accueil avec un statut 200
+ * (« soft 404 », pénalisé par Google).
+ *
+ * Page statique unique : la langue de l'URL demandée n'est pas connue au
+ * build, d'où un contenu bilingue FR / EN.
+ */
+import Layout from "../layouts/Layout.astro";
+import Button from "../components/ui/Button.astro";
+---
+
+<Layout title="Page introuvable — Refuge du Nid d'Aigle">
+  <section class="px-6 pb-24 pt-28 md:px-[8%] lg:pt-32.5">
+    <div class="eyebrow">Erreur 404</div>
+    <h1 class="serif mt-3.5 text-title">Page introuvable</h1>
+    <p class="mt-6 max-w-xl text-muted">
+      Cette page n'existe pas ou a été déplacée.
+    </p>
+    <p class="mt-2 max-w-xl text-muted" lang="en">
+      This page doesn't exist or has been moved.
+    </p>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <Button href="/fr/" variant="primary">Retour à l'accueil</Button>
+      <Button href="/en/"><span lang="en">Back to home</span></Button>
+    </div>
+  </section>
+</Layout>
