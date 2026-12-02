@@ -10,7 +10,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "astro": "astro",
-    "deploy": "astro build && wrangler deploy"
+    "preview:cloudflare": "astro build && wrangler pages dev"
   },
   "repository": {
     "type": "git",

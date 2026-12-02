@@ -1,10 +1,10 @@
-// Déploiement Cloudflare Workers (site 100 % statique : aucun code serveur).
-// Build : `npm run build` → Cloudflare sert le contenu de ./dist.
+// Déploiement Cloudflare Pages (site 100 % statique : aucun code serveur).
+// Pages build `npm run build` puis sert le contenu de ./dist.
+// Ce fichier fait foi : les réglages qu'il contient ne sont plus modifiables
+// dans le dashboard Cloudflare.
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "nid-aigle",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./dist"
-  }
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01"
 }
