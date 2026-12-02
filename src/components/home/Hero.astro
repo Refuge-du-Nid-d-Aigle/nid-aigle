@@ -3,7 +3,7 @@ import { Image } from "astro:assets";
 import { getLangFromUrl, useTranslations, localizedPath } from "../../i18n";
 import Button from "../ui/Button.astro";
 import BookingNotice from "../ui/BookingNotice.astro";
-import { BOOKING_OPEN } from "../../config";
+import { booking } from "../../config";
 import heroImg from "../../assets/home/hero.jpg";
 
 const lang = getLangFromUrl(Astro.url);
@@ -36,13 +36,13 @@ const { hero } = useTranslations(lang).home;
   >
     <!-- Titre + CTA -->
     <div class="lg:max-w-180">
-      <!-- Bandeau réservations fermées (masqué si BOOKING_OPEN = true) -->
-      <BookingNotice variant="overlay" class="mb-8 max-w-140 lg:mb-10" />
+      <!-- Bandeau réservations fermées (masqué si booking.open = true) -->
+      <BookingNotice class="mb-8 max-w-140 lg:mb-10" />
 
       <div class="eyebrow mb-4 text-[#b8b5ad]">{hero.eyebrow}</div>
       <h1 class="serif mb-6 text-display text-[#f4f3ef] lg:mb-7" set:html={hero.title} />
       <Button href={localizedPath(lang, "tarifs")} variant="primary">
-        {BOOKING_OPEN ? hero.cta : hero.ctaClosed}
+        {booking.open ? hero.cta : hero.ctaClosed}
       </Button>
     </div>
 

@@ -1,5 +1,6 @@
 ---
 import { getLangFromUrl, useTranslations, localizedPath, type RouteKey } from "../../i18n";
+import { booking } from "../../config";
 
 const lang = getLangFromUrl(Astro.url);
 const { cards } = useTranslations(lang).home;
@@ -20,7 +21,9 @@ const { cards } = useTranslations(lang).home;
         >
           <span class="eyebrow">{item.n}</span>
           <h3 class="serif text-h3">{item.title}</h3>
-          <p class="font-sans text-[14px] leading-[1.7] text-muted">{item.desc}</p>
+          <p class="font-sans text-[14px] leading-[1.7] text-muted">
+            {!booking.open && item.descClosed ? item.descClosed : item.desc}
+          </p>
           <span class="eyebrow mt-auto">{cards.more}</span>
         </a>
       ))

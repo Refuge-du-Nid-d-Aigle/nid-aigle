@@ -1,4 +1,7 @@
 import type { Dictionary } from "./fr";
+import { booking } from "../config";
+
+const { season } = booking;
 
 /**
  * Dictionnaire ANGLAIS.
@@ -15,7 +18,7 @@ const en: Dictionary = {
     tarifs: {
       title: "Rates & Booking — Refuge du Nid d'Aigle",
       description:
-        "Rates and online booking for an overnight stay at the Refuge du Nid d'Aigle, 2026 season.",
+        `Rates and online booking for an overnight stay at the Refuge du Nid d'Aigle, ${season} season.`,
     },
     contact: {
       title: "Contact & Access — Refuge du Nid d'Aigle",
@@ -54,7 +57,7 @@ const en: Dictionary = {
       { text: "Saint-Gervais-les-Bains" },
     ],
     deptLogoLabel: "Haute-Savoie Department",
-    copyright: "© 2026 — Bak Studio",
+    copyright: `© ${new Date().getFullYear()} — Bak Studio`,
   },
 
   home: {
@@ -95,7 +98,8 @@ const en: Dictionary = {
           n: "01",
           title: "Rates & Booking",
           target: "tarifs",
-          desc: "Half board, overnight-only or packed lunch. See the 2026 rates and book your bed online.",
+          desc: `Half board, overnight-only or packed lunch. See the ${season} rates and book your bed online.`,
+          descClosed: `Half board, overnight-only or packed lunch. See the ${season} rates.`,
         },
         {
           n: "02",
@@ -115,7 +119,7 @@ const en: Dictionary = {
 
   tarifs: {
     header: {
-      eyebrow: "Rates & Booking · 2026 Season",
+      eyebrow: `Rates & Booking · ${season} Season`,
       title: "Rates &amp;<br><em>booking</em>.", // HTML
     },
     booking: {
@@ -129,6 +133,15 @@ const en: Dictionary = {
       // HTML — contains a mailto link
       fallback:
         "If no places are available for online booking, email us at <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>.",
+    },
+    bookingClosed: {
+      eyebrow: "Bookings",
+      title: "Bookings <em>closed</em>.", // HTML
+      intro:
+        "Bookings are not open at the moment. They are made online only, on the booking platform of the Pays du Mont-Blanc refuges.",
+      // HTML — contains a mailto link
+      contact:
+        "Any questions? Email us at <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>.",
     },
     practical: {
       eyebrow: "Good to know",
