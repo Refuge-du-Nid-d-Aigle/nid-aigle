@@ -64,6 +64,8 @@ const fr = {
     ],
     deptLogoLabel: "Département de la Haute-Savoie",
     copyright: `© ${new Date().getFullYear()} Refuge du Nid d'Aigle · Site réalisé par Bak Studio`,
+    legalHeading: "Pages légales",
+    legalLinks: { legal: "Mentions légales & confidentialité", terms: "CGV" },
   },
 
   home: {
@@ -141,6 +143,8 @@ const fr = {
       fallback:
         "S'il n'y a plus de places disponibles à la réservation en ligne, écrivez-nous à <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>.",
     },
+    // Lien vers les CGV, affiché sous le bloc réservation (ouvert ou fermé)
+    termsLink: "Conditions générales de vente →",
     // Remplace le bloc `booking` quand les réservations sont fermées (booking.open = false)
     bookingClosed: {
       eyebrow: "Réservations",

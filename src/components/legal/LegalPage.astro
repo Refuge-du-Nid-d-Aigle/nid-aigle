@@ -1,0 +1,55 @@
+---
+/**
+ * Gabarit commun aux pages légales (mentions légales, CGV).
+ *
+ * Le texte vit dans des fichiers Markdown, un par page et par langue :
+ *   src/content/legal/<page>.<lang>.md
+ * Pour corriger un texte, il suffit d'éditer le .md (même sur GitHub, avec le crayon ✏️).
+ *
+ * Frontmatter attendu dans chaque .md :
+ *   eyebrow     — petit surtitre au-dessus du H1
+ *   title       — H1 (HTML autorisé : <em>, <br>)
+ *   metaTitle   — balise <title>
+ *   description — meta description (SEO)
+ *   updated     — date de dernière mise à jour affichée en haut de page
+ *
+ * Les infos encore manquantes sont balisées <mark>…</mark> dans le Markdown :
+ * elles ressortent en jaune sur la page pour ne pas être oubliées.
+ */
+import Layout from "../../layouts/Layout.astro";
+import { getLangFromUrl, type Lang } from "../../i18n";
+
+type LegalDoc = {
+  frontmatter: {
+    eyebrow: string;
+    title: string;
+    metaTitle: string;
+    description: string;
+    updated: string;
+  };
+  Content: (props: Record<string, never>) => unknown;
+};
+
+interface Props {
+  /** Le même document dans chaque langue. */
+  docs: Record<Lang, LegalDoc>;
+}
+
+const lang = getLangFromUrl(Astro.url);
+const { frontmatter: fm, Content } = Astro.props.docs[lang];
+const updatedLabel = lang === "fr" ? "Dernière mise à jour" : "Last updated";
+---
+
+<Layout title={fm.metaTitle} description={fm.description}>
+  <section
+    class="border-b border-line-strong px-6 pb-12 pt-28 md:px-[8%] lg:pb-12.5 lg:pt-32.5"
+  >
+    <div class="eyebrow">{fm.eyebrow}</div>
+    <h1 class="serif mt-3.5 text-title" set:html={fm.title} />
+    <p class="eyebrow mt-6">{updatedLabel} · {fm.updated}</p>
+  </section>
+
+  <article class="legal-prose px-6 pb-20 pt-12 md:px-[8%] lg:pb-27.5">
+    <Content />
+  </article>
+</Layout>

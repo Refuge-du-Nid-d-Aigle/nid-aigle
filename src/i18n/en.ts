@@ -58,6 +58,8 @@ const en: Dictionary = {
     ],
     deptLogoLabel: "Haute-Savoie Department",
     copyright: `© ${new Date().getFullYear()} Refuge du Nid d'Aigle · Website by Bak Studio`,
+    legalHeading: "Legal pages",
+    legalLinks: { legal: "Legal notice & privacy", terms: "Terms of sale" },
   },
 
   home: {
@@ -134,6 +136,8 @@ const en: Dictionary = {
       fallback:
         "If no places are available for online booking, email us at <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>.",
     },
+    // Link to the terms of sale, shown under the booking block (open or closed)
+    termsLink: "Terms and conditions of sale →",
     bookingClosed: {
       eyebrow: "Bookings",
       title: "Bookings <em>closed</em>.", // HTML
