@@ -40,7 +40,7 @@ Toute reproduction, représentation ou diffusion, totale ou partielle, sans auto
 
 - Vue aérienne 3D de la page Contact : © Google Earth.
 - Logo du Département de la Haute-Savoie : © Département de la Haute-Savoie.
-- Photographies : <mark>À COMPLÉTER — auteur(s) des photos, si elles ne sont pas de l'équipe du refuge</mark>.
+- Photographies : © Lunae, photographes à Sallanches — [lunae.pro](https://lunae.pro), sauf mention contraire.
 
 ## 5. Liens vers d'autres sites
 
@@ -56,10 +56,10 @@ Comme tout site web, l'hébergeur (Cloudflare) traite des données techniques de
 
 ### Réservations et demandes par e-mail ou téléphone
 
-Lorsque vous nous contactez ou réservez directement auprès du refuge, nous utilisons vos données (nom, coordonnées, dates de séjour, nombre de personnes) uniquement pour répondre à votre demande et gérer votre réservation.
+Les réservations se font uniquement sur la plateforme en ligne (voir ci-dessous). Lorsque vous nous écrivez ou nous appelez, et lorsque nous recevons votre réservation, nous utilisons vos données (nom, coordonnées, dates de séjour, nombre de personnes) uniquement pour répondre à votre demande et vous accueillir au refuge.
 
 - **Responsable du traitement :** LE BIONNASSAY, coordonnées ci-dessus.
-- **Base légale :** l'exécution du contrat de réservation (ou des mesures prises à votre demande avant sa conclusion) et le respect de nos obligations légales, notamment comptables.
+- **Base légale :** l'exécution de votre réservation (ou des mesures prises à votre demande avant celle-ci) et le respect de nos obligations légales, notamment comptables.
 - **Destinataires :** l'équipe du refuge uniquement. Vos données ne sont ni vendues ni cédées.
 - **Durée de conservation :** le temps de traiter votre demande et votre séjour ; les pièces comptables (factures) sont conservées 10 ans, comme l'impose la loi.
 

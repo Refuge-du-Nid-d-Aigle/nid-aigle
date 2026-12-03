@@ -42,7 +42,7 @@ Any reproduction, representation or distribution, in whole or in part, without p
 
 - 3D aerial view on the Contact page: © Google Earth.
 - Haute-Savoie Department logo: © Département de la Haute-Savoie.
-- Photographs: <mark>TO BE COMPLETED — photographer(s), if not taken by the refuge team</mark>.
+- Photographs: © Lunae, photographers in Sallanches — [lunae.pro](https://lunae.pro), unless stated otherwise.
 
 ## 5. Links to other websites
 
@@ -58,10 +58,10 @@ Like any website, the hosting provider (Cloudflare) processes technical connecti
 
 ### Bookings and enquiries by email or phone
 
-When you contact us or book directly with the refuge, we use your data (name, contact details, dates of stay, number of guests) solely to answer your request and manage your booking.
+Bookings are made only on the online platform (see below). When you email or call us, and when we receive your booking, we use your data (name, contact details, dates of stay, number of guests) solely to answer your request and welcome you at the refuge.
 
 - **Data controller:** LE BIONNASSAY, contact details above.
-- **Legal basis:** performance of the booking contract (or steps taken at your request before entering into it) and compliance with our legal obligations, in particular accounting obligations.
+- **Legal basis:** performance of your booking (or steps taken at your request before it) and compliance with our legal obligations, in particular accounting obligations.
 - **Recipients:** the refuge team only. Your data is never sold or transferred.
 - **Retention:** as long as needed to handle your request and your stay; accounting records (invoices) are kept for 10 years, as required by French law.
 

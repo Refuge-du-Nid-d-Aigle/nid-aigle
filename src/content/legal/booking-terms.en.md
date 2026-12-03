@@ -8,106 +8,72 @@ updated: December 3, 2026
 
 *This is an English translation provided for convenience. In case of discrepancy, the French version prevails.*
 
-## Article 1 — Purpose and scope
+## Article 1 — Online booking only
 
-These terms and conditions of sale ("Terms") apply to bookings of overnight stays and meals at the **Refuge du Nid d'Aigle**, operated by **LE BIONNASSAY**, a French SARL with a share capital of €5,000, 64 Impasse de Crespin, 74170 Saint-Gervais-les-Bains, France, RCS Annecy 104 340 799 (hereinafter "the refuge").
+Overnight stays and meals at the **Refuge du Nid d'Aigle** can be booked **online only**, on the [Pays du Mont-Blanc refuge booking platform](https://www.monrefugepaysdumontblanc.com/uk/il4-refuge_i136101-refuge-du-nid-d-aigle.aspx).
 
-Which terms apply depends on how you book:
+The applicable terms and conditions of sale are **those shown on the platform and accepted during payment**. This page summarises their key points; in case of discrepancy, the terms accepted on the platform prevail.
 
-- **Direct booking with the refuge** (phone or email): these Terms apply.
-- **Online booking** on the Pays du Mont-Blanc refuge platform: the platform's own terms and conditions of sale, accepted during online payment, apply (see Article 12).
+## Article 2 — The seller
 
-The customer declares that they are of legal age and have the capacity to enter into a contract. The applicable Terms are those in force on the date of booking.
+The refuge is operated by **LE BIONNASSAY**, a French SARL with a share capital of €5,000, 64 Impasse de Crespin, 74170 Saint-Gervais-les-Bains, France, RCS Annecy 104 340 799. Contact: [+33 4 50 58 05 78](tel:+33450580578) — [refuge@niddaigle.com](mailto:refuge@niddaigle.com).
 
-## Article 2 — Services
+## Article 3 — Services and prices
 
-The refuge offers dormitory accommodation with half board (overnight stay, dinner and breakfast) or overnight stay only, as well as meals and packed lunches. Details of the services and practical conditions (blankets provided, sleeping-bag liner required, no shower, non-drinking water, no pets for overnight stays…) are given on the [Rates & Booking](/en/rates) page.
+The refuge offers dormitory accommodation with half board (overnight stay, dinner and breakfast) or overnight stay only, as well as meals and packed lunches. Details of the services, prices and practical conditions are given on the [Rates & Booking](/en/rates) page.
 
-The refuge is a shared high-mountain hut: comfort is basic and dormitories are shared.
+- Prices are stated **per person**, in euros.
+- Child and youth rates apply according to the age brackets shown on the Rates page.
+- The **tourist tax** is not included in the prices shown. It is charged in addition on behalf of the municipality of Saint-Gervais-les-Bains.
 
-## Article 3 — Prices
+## Article 4 — Booking and payment
 
-Prices are stated **per person**, in euros, including all taxes, on the [Rates & Booking](/en/rates) page. Child and youth rates apply according to the age brackets shown on that page.
+- The booking is **confirmed and guaranteed** once the deposit has been paid online by bank card. A confirmation email is then sent: please keep it.
+- Any **balance** is paid on site, at the refuge.
+- **Booking fees** are charged by the Association des Gardiens de Refuges et Gîtes du Tour du Pays du Mont-Blanc, which runs the platform: 2% of the basket, with a minimum of €2 and a maximum of €10. They are **non-refundable**, including in case of cancellation.
 
-The **tourist tax** is not included in the prices shown. It is charged in addition on behalf of the municipality of Saint-Gervais-les-Bains.
+## Article 5 — Changes to a booking
 
-The applicable price is the one in force on the day the booking is confirmed.
+Any change request must be sent **directly to the refuge**, by phone or email. It only takes effect once confirmed by the refuge, subject to availability.
 
-## Article 4 — Direct booking
+## Article 6 — Cancellation by the customer
 
-1. The customer sends a request by phone on [+33 4 50 58 05 78](tel:+33450580578) or by email to [refuge@niddaigle.com](mailto:refuge@niddaigle.com), stating the dates, number of guests (and children's ages) and the services required.
-2. If places are available, the refuge sends a booking summary **by email**: dates, number of guests, services, total price, deposit amount and a link to these Terms.
-3. The booking becomes **firm and final once the refuge has received the deposit**. Paying the deposit constitutes acceptance of these Terms.
-
-The customer should keep the confirmation email.
-
-## Article 5 — Payment
-
-**Deposit:** <mark>TO BE COMPLETED — deposit amount or percentage, and payment method (bank transfer, card payment link…)</mark>.
-
-Amounts paid at booking are a **deposit (acompte)**, not a forfeitable reservation fee (arrhes): the booking is binding on both the customer and the refuge, and its cancellation is governed by Article 7.
-
-**Balance:** the balance is paid on site, at the refuge. Accepted payment methods: <mark>TO BE COMPLETED — cash, cheque, bank card?</mark>. As the refuge is isolated at altitude, card payment may be unavailable if the network is down: please bring another means of payment.
-
-## Article 6 — Changes to a booking
-
-Any change request (dates, number of guests, services) must be sent to the refuge by phone or email. It only takes effect once the refuge has **confirmed it in writing**, subject to availability.
-
-A reduction in the number of guests is treated as a partial cancellation, under the scale in Article 7.
-
-## Article 7 — Cancellation by the customer
-
-Any cancellation must be made **in writing**, by email to [refuge@niddaigle.com](mailto:refuge@niddaigle.com). The date the email is received is authoritative.
+Any cancellation must be made **in writing, directly to the refuge**, by email to [refuge@niddaigle.com](mailto:refuge@niddaigle.com).
 
 | Cancellation date | Refund |
 |---|---|
-| 31 days or more before the arrival date | 80% of the amounts paid (20% is retained to cover cancellation handling costs) |
+| More than 30 days before the arrival date | 80% of the amounts paid (20% is retained to cover refund and handling costs) |
 | 30 days or less before the arrival date | No refund: amounts paid are retained by the refuge |
 
-This scale applies **whatever the reason for cancellation**. In particular, bad weather does not entitle the customer to a refund. If you cancel for health reasons, a medical certificate may be requested; it can in particular be used to claim under a cancellation insurance policy (see Article 11).
+- Bad weather is not accepted as a reason for cancellation.
+- For cancellation on health grounds, a valid medical certificate must be provided.
+- Refunds are made within 90 days of the request.
+- The platform's booking fees are non-refundable.
 
-Refunds are made by bank transfer or by the payment method used at booking, within a maximum of 90 days of receipt of the request.
+## Article 7 — No-show
 
-## Article 8 — No-show and late arrival
-
-If the customer does not show up at the refuge without prior cancellation ("no-show"), the booking is treated as cancelled less than 30 days before arrival: amounts paid are retained by the refuge, which reserves the right to claim payment of the full booking amount.
+If the customer does not show up at the refuge without prior cancellation, the refuge reserves the right to charge the full amount of the booking.
 
 For your safety, please phone the refuge if you are significantly delayed or change your itinerary.
 
-## Article 9 — Cancellation or change by the refuge
+## Article 8 — No right of withdrawal
 
-If the refuge has to cancel a booking, in particular in the event of force majeure, an administrative decision or safety conditions that do not allow guests to be accommodated (closure of the refuge, natural hazard…), the customer is refunded **all amounts paid**, without any further compensation.
+Under Article L221-28, 12° of the French Consumer Code, the 14-day right of withdrawal **does not apply** to accommodation and catering services provided on a specific date. Only the cancellation terms in Article 6 apply.
 
-## Article 10 — No right of withdrawal
-
-Under Article L221-28, 12° of the French Consumer Code, the 14-day right of withdrawal **does not apply** to accommodation and catering services provided on a specific date. Only the cancellation terms in Article 7 apply.
-
-## Article 11 — Insurance and liability
+## Article 9 — Insurance and liability
 
 The refuge strongly recommends taking out:
 
-- **cancellation / trip interruption insurance**, which may cover non-refundable amounts according to the insurer's terms;
+- the **cancellation / trip interruption insurance** offered when booking on the platform, which may cover non-refundable amounts according to the insurer's terms;
 - **insurance covering mountain search and rescue costs**, as some costs (evacuation, repatriation, medical care) may be borne by the person rescued.
 
 Mountain activities (hiking, mountaineering…) are undertaken at the participants' own risk. Information given by the refuge on routes and mountain conditions is for guidance only and does not replace each person's experience, equipment and judgement.
 
-The customer agrees to respect the refuge's house rules, opening hours and other guests. Please keep your valuables with you.
+## Article 10 — Personal data
 
-## Article 12 — Online booking on the platform
+Data entered when booking is processed by the platform; the refuge receives the data needed to welcome you. Details are given in our [privacy policy](/en/legal-notice).
 
-Bookings made on the Pays du Mont-Blanc refuge platform are governed by the platform's terms and conditions of sale, which the customer accepts during online payment. They provide in particular for:
-
-- payment of the deposit online by bank card, with the balance paid at the refuge;
-- **booking fees** charged by the Association des Gardiens de Refuges et Gîtes du Tour du Pays du Mont-Blanc, equal to 2% of the basket (minimum €2, maximum €10), **non-refundable** in case of cancellation;
-- an optional cancellation / trip interruption insurance.
-
-Any request to change or cancel an online booking must be sent **directly to the refuge**, by email to [refuge@niddaigle.com](mailto:refuge@niddaigle.com).
-
-## Article 13 — Personal data
-
-Data provided when booking is used solely to manage the booking. Details are given in our [privacy policy](/en/legal-notice).
-
-## Article 14 — Complaints and mediation
+## Article 11 — Complaints and mediation
 
 Any complaint must first be sent in writing to the refuge, by email to [refuge@niddaigle.com](mailto:refuge@niddaigle.com) or by post to the registered office.
 
@@ -117,6 +83,6 @@ If the complaint is not resolved, the customer may refer the matter, **free of c
 
 The customer must refer the matter to the mediator within one year of their written complaint to the refuge.
 
-## Article 15 — Governing law
+## Article 12 — Governing law
 
-These Terms are governed by French law. Failing an amicable settlement, any dispute may be brought before the competent courts under ordinary rules of jurisdiction.
+These terms are governed by French law. Failing an amicable settlement, any dispute may be brought before the competent courts under ordinary rules of jurisdiction.
