@@ -4,7 +4,7 @@ import Button from "../ui/Button.astro";
 import { booking } from "../../config";
 
 const lang = getLangFromUrl(Astro.url);
-const { booking: open, bookingClosed: closed, practical } = useTranslations(lang).tarifs;
+const { booking: open, bookingClosed: closed, practical, termsNote } = useTranslations(lang).tarifs;
 const reopening = booking.reopening?.[lang];
 ---
 
@@ -25,6 +25,7 @@ const reopening = booking.reopening?.[lang];
           class="mt-6 max-w-135 font-sans text-[13px] leading-[1.7] text-muted [&_a]:text-ink [&_a]:underline"
           set:html={open.fallback}
         />
+        <p class="mt-4 max-w-135 font-sans text-[13px] leading-[1.7] text-muted">{termsNote}</p>
       </div>
     ) : (
       <div>
@@ -38,6 +39,7 @@ const reopening = booking.reopening?.[lang];
           class="mt-6 max-w-135 font-sans text-[13px] leading-[1.7] text-muted [&_a]:text-ink [&_a]:underline"
           set:html={closed.contact}
         />
+        <p class="mt-4 max-w-135 font-sans text-[13px] leading-[1.7] text-muted">{termsNote}</p>
       </div>
     )
   }

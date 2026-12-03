@@ -57,7 +57,8 @@ const en: Dictionary = {
       { text: "Saint-Gervais-les-Bains" },
     ],
     deptLogoLabel: "Haute-Savoie Department",
-    copyright: `© ${new Date().getFullYear()} — Bak Studio`,
+    copyright: `© ${new Date().getFullYear()} Refuge du Nid d'Aigle · Website by Bak Studio`,
+    legalLink: "Legal notice & privacy",
   },
 
   home: {
@@ -134,6 +135,10 @@ const en: Dictionary = {
       fallback:
         "If no places are available for online booking, email us at <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>.",
     },
+    // Sentence shown under the booking block (open or closed): the terms of sale
+    // are the booking platform's, the website does not publish its own.
+    termsNote:
+      "Terms of sale and cancellation are those of the booking platform, shown before payment.",
     bookingClosed: {
       eyebrow: "Bookings",
       title: "Bookings <em>closed</em>.", // HTML

@@ -63,7 +63,8 @@ const fr = {
       { text: "Saint-Gervais-les-Bains" },
     ],
     deptLogoLabel: "Département de la Haute-Savoie",
-    copyright: `© ${new Date().getFullYear()} — Bak Studio`,
+    copyright: `© ${new Date().getFullYear()} Refuge du Nid d'Aigle · Site réalisé par Bak Studio`,
+    legalLink: "Mentions légales & confidentialité",
   },
 
   home: {
@@ -141,6 +142,10 @@ const fr = {
       fallback:
         "S'il n'y a plus de places disponibles à la réservation en ligne, écrivez-nous à <a href='mailto:refuge@niddaigle.com'>refuge@niddaigle.com</a>.",
     },
+    // Phrase affichée sous le bloc réservation (ouvert ou fermé) : les CGV sont
+    // celles de la plateforme, le site n'en publie pas.
+    termsNote:
+      "Les conditions de vente et d'annulation sont celles de la plateforme de réservation, présentées avant le paiement.",
     // Remplace le bloc `booking` quand les réservations sont fermées (booking.open = false)
     bookingClosed: {
       eyebrow: "Réservations",

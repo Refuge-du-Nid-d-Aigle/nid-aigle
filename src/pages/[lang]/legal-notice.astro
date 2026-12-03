@@ -1,0 +1,13 @@
+---
+import LegalPage from "../../components/legal/LegalPage.astro";
+import { dictionaries } from "../../i18n";
+// Texte de la page : à modifier directement dans ces fichiers Markdown.
+import * as fr from "../../content/legal/legal-notice.fr.md";
+import * as en from "../../content/legal/legal-notice.en.md";
+
+export function getStaticPaths() {
+  return Object.keys(dictionaries).map((lang) => ({ params: { lang } }));
+}
+---
+
+<LegalPage docs={{ fr, en }} />

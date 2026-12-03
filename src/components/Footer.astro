@@ -64,7 +64,12 @@ const navLinks: { key: RouteKey; label: string }[] = [
     />
   </div>
 
-  <div class="col-span-full mt-2.5 border-t border-line pt-4.5">
+  <div
+    class="col-span-full mt-2.5 flex flex-col gap-3 border-t border-line pt-4.5 md:flex-row md:items-center md:justify-between"
+  >
     <span class="eyebrow">{t.footer.copyright}</span>
+    <a href={localizedPath(lang, "legal")} class="eyebrow text-ink! no-underline hover:underline">
+      {t.footer.legalLink}
+    </a>
   </div>
 </footer>
