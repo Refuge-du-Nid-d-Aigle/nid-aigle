@@ -16,7 +16,6 @@ Le site **www.niddaigle.com** est édité par la société qui exploite le Refug
 | Forme juridique | Société à responsabilité limitée (SARL) au capital de 5 000 € |
 | Siège social | 64 Impasse de Crespin, 74170 Saint-Gervais-les-Bains, France |
 | Immatriculation | RCS Annecy 104 340 799 — SIRET 104 340 799 00014 |
-| N° de TVA intracommunautaire | <mark>À COMPLÉTER</mark> |
 | Téléphone | [04 50 58 05 78](tel:+33450580578) |
 | E-mail | [refuge@niddaigle.com](mailto:refuge@niddaigle.com) |
 
@@ -40,7 +39,7 @@ Toute reproduction, représentation ou diffusion, totale ou partielle, sans auto
 
 - Vue aérienne 3D de la page Contact : © Google Earth.
 - Logo du Département de la Haute-Savoie : © Département de la Haute-Savoie.
-- Photographies : © Lunae, photographes à Sallanches — [lunae.pro](https://lunae.pro), sauf mention contraire.
+- Photographies : © Lunae, photographes à Sallanches, sauf mention contraire.
 
 ## 5. Liens vers d'autres sites
 

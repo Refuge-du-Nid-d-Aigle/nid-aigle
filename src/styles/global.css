@@ -74,7 +74,7 @@
 }
 
 /* ------------------------------------------------------------------ */
-/*  Texte long des pages légales (mentions légales, CGV).             */
+/*  Texte long des pages légales (mentions légales).                  */
 /*  Le contenu vient de fichiers Markdown (src/content/legal/) : on   */
 /*  ne peut pas y mettre de classes Tailwind, d'où ces styles ciblés. */
 /* ------------------------------------------------------------------ */
@@ -142,7 +142,7 @@
     font-weight: 600;
   }
 
-  /* Tableaux (barème d'annulation, identité de l'éditeur…) */
+  /* Tableaux (identité de l'éditeur…) */
   .legal-prose table {
     width: 100%;
     margin-bottom: 1.25rem;
@@ -165,12 +165,5 @@
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--color-muted);
-  }
-
-  /* Info encore à compléter : bien visible pour ne pas partir en ligne telle quelle */
-  .legal-prose mark {
-    padding: 0 0.25em;
-    background: #fde68a;
-    color: var(--color-ink);
   }
 }

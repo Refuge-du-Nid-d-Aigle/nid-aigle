@@ -18,7 +18,6 @@ The website **www.niddaigle.com** is published by the company that operates the 
 | Legal form | SARL (French limited liability company) with a share capital of €5,000 |
 | Registered office | 64 Impasse de Crespin, 74170 Saint-Gervais-les-Bains, France |
 | Registration | RCS Annecy 104 340 799 — SIRET 104 340 799 00014 |
-| EU VAT number | <mark>TO BE COMPLETED</mark> |
 | Phone | [+33 4 50 58 05 78](tel:+33450580578) |
 | Email | [refuge@niddaigle.com](mailto:refuge@niddaigle.com) |
 
@@ -42,7 +41,7 @@ Any reproduction, representation or distribution, in whole or in part, without p
 
 - 3D aerial view on the Contact page: © Google Earth.
 - Haute-Savoie Department logo: © Département de la Haute-Savoie.
-- Photographs: © Lunae, photographers in Sallanches — [lunae.pro](https://lunae.pro), unless stated otherwise.
+- Photographs: © Lunae, photographers in Sallanches, unless stated otherwise.
 
 ## 5. Links to other websites
 

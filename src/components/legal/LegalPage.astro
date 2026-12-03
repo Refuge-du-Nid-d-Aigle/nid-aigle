@@ -1,6 +1,6 @@
 ---
 /**
- * Gabarit commun aux pages légales (mentions légales, CGV).
+ * Gabarit des pages légales (aujourd'hui : mentions légales & confidentialité).
  *
  * Le texte vit dans des fichiers Markdown, un par page et par langue :
  *   src/content/legal/<page>.<lang>.md
@@ -12,9 +12,6 @@
  *   metaTitle   — balise <title>
  *   description — meta description (SEO)
  *   updated     — date de dernière mise à jour affichée en haut de page
- *
- * Les infos encore manquantes sont balisées <mark>…</mark> dans le Markdown :
- * elles ressortent en jaune sur la page pour ne pas être oubliées.
  */
 import Layout from "../../layouts/Layout.astro";
 import { getLangFromUrl, type Lang } from "../../i18n";
