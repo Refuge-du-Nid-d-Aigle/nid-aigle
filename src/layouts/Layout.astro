@@ -1,4 +1,11 @@
 ---
+// Polices hébergées avec le site (paquets @fontsource) plutôt que chargées
+// depuis Google Fonts : aucune adresse IP de visiteur n'est transmise à Google
+// (RGPD), et une connexion à un domaine tiers en moins au chargement.
+import "@fontsource/instrument-serif/400.css";
+import "@fontsource/instrument-serif/400-italic.css";
+import "@fontsource/jetbrains-mono/400.css";
+import "@fontsource/jetbrains-mono/500.css";
 import "../styles/global.css";
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
@@ -47,13 +54,6 @@ const alternates = [
         </>
       )
     }
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body class="relative min-h-screen overflow-x-hidden bg-bg">
     <Nav />
