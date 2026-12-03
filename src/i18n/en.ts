@@ -57,7 +57,7 @@ const en: Dictionary = {
       { text: "Saint-Gervais-les-Bains" },
     ],
     deptLogoLabel: "Haute-Savoie Department",
-    copyright: `© ${new Date().getFullYear()} — Bak Studio`,
+    copyright: `© ${new Date().getFullYear()} Refuge du Nid d'Aigle · Website by Bak Studio`,
   },
 
   home: {

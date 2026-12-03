@@ -63,7 +63,7 @@ const fr = {
       { text: "Saint-Gervais-les-Bains" },
     ],
     deptLogoLabel: "Département de la Haute-Savoie",
-    copyright: `© ${new Date().getFullYear()} — Bak Studio`,
+    copyright: `© ${new Date().getFullYear()} Refuge du Nid d'Aigle · Site réalisé par Bak Studio`,
   },
 
   home: {
