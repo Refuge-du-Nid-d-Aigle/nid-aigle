@@ -1,0 +1,54 @@
+---
+import { getLangFromUrl } from "../../i18n";
+import { carte, formatPrice } from "../../data/carte";
+
+const lang = getLangFromUrl(Astro.url);
+---
+
+<section class="px-6 pb-16 pt-12 md:px-[8%] lg:pb-27.5 lg:pt-17.5">
+  <!-- Une carte par catégorie, 2 colonnes à partir de md — même style que PricingTable -->
+  <div class="grid grid-cols-1 items-start gap-6 md:grid-cols-2">
+    {
+      carte.map((category) => (
+        <div
+          id={category.id}
+          class="scroll-mt-28 overflow-hidden rounded-sm border border-line-strong bg-paper"
+        >
+          <!-- En-tête de catégorie -->
+          <div class="border-b border-line-strong bg-[#ecebe4] px-5.5 py-4.5">
+            <h2 class="serif text-h4">{category.title[lang]}</h2>
+            {category.note && (
+              <div class="mt-1 font-sans text-[12.5px] text-muted">{category.note[lang]}</div>
+            )}
+          </div>
+
+          <!-- Lignes : nom + description à gauche, prix aligné à droite -->
+          <ul>
+            {category.items.map((item, i) => (
+              <li
+                class:list={[
+                  "flex items-baseline justify-between gap-6 px-5.5 py-4",
+                  i < category.items.length - 1 && "border-b border-line",
+                ]}
+              >
+                <div>
+                  <div class="serif text-[22px] leading-tight">{item.name[lang]}</div>
+                  {item.description && (
+                    <div class="mt-1 font-sans text-[12.5px] text-muted">
+                      {item.description[lang]}
+                    </div>
+                  )}
+                </div>
+                {item.price !== undefined && (
+                  <span class="serif shrink-0 text-[20px] tabular-nums">
+                    {formatPrice(item.price, lang)}
+                  </span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+</section>

@@ -20,6 +20,11 @@ const en: Dictionary = {
       description:
         `Rates and online booking for an overnight stay at the Refuge du Nid d'Aigle, ${season} season.`,
     },
+    carte: {
+      title: "Menu — Refuge du Nid d'Aigle",
+      description:
+        "Meals, sweets and drinks served at the Refuge du Nid d'Aigle, at 2,412 m: the menu and prices.",
+    },
     contact: {
       title: "Contact & Access — Refuge du Nid d'Aigle",
       description:
@@ -35,6 +40,7 @@ const en: Dictionary = {
   nav: {
     home: "Home",
     tarifs: "Rates & Booking",
+    carte: "Menu",
     about: "About",
     contact: "Contact",
   },
@@ -154,6 +160,7 @@ const en: Dictionary = {
         { label: "Shower", value: "No shower" },
         { label: "Pets", value: "Not allowed for overnight stays" },
       ],
+      carteLink: "See the refuge menu →",
     },
     pricing: {
       eyebrow: "Rate card",
@@ -180,6 +187,15 @@ const en: Dictionary = {
         },
         { ref: "C", title: "School group overnight", detail: "", price: "5 €" },
       ],
+    },
+  },
+
+  carte: {
+    header: {
+      eyebrow: "Menu",
+      title: "Food <em>&amp; drinks</em>.", // HTML
+      intro:
+        "A day-trip break or a stop on the way to the Goûter: meals, sweets and drinks served at the refuge.",
     },
   },
 
