@@ -1,0 +1,27 @@
+---
+import { getLangFromUrl, useTranslations } from "../../i18n";
+import { carte } from "../../data/carte";
+import Chip from "../ui/Chip.astro";
+
+const lang = getLangFromUrl(Astro.url);
+const { header } = useTranslations(lang).carte;
+---
+
+<section
+  class="border-b border-line-strong px-6 pb-12 pt-28 md:px-[8%] lg:pb-12.5 lg:pt-32.5"
+>
+  <div class="eyebrow">{header.eyebrow}</div>
+  <h1 class="serif mt-3.5 text-title" set:html={header.title} />
+  <p class="mt-6 max-w-135 font-sans text-[15px] leading-[1.75] text-ink">{header.intro}</p>
+
+  <!-- Raccourcis vers chaque catégorie (ancres #id de src/data/carte.ts) -->
+  <nav class="mt-8 flex flex-wrap gap-2" aria-label={header.eyebrow}>
+    {
+      carte.map((category) => (
+        <a href={`#${category.id}`} class="no-underline">
+          <Chip>{category.title[lang]}</Chip>
+        </a>
+      ))
+    }
+  </nav>
+</section>

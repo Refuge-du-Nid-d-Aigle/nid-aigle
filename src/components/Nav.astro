@@ -5,7 +5,7 @@ import LangSwitcher from "./LangSwitcher.astro";
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-const links: RouteKey[] = ["tarifs", "about"];
+const links: RouteKey[] = ["tarifs", "carte", "about"];
 
 const here = Astro.url.pathname.replace(/\/+$/, "") || "/";
 const isActive = (key: RouteKey) => {

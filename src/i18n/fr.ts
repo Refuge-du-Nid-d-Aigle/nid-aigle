@@ -25,6 +25,11 @@ const fr = {
       description:
         `Tarifs et réservation en ligne pour une nuitée au Refuge du Nid d'Aigle, saison ${season}.`,
     },
+    carte: {
+      title: "La carte — Refuge du Nid d'Aigle",
+      description:
+        "Plats, douceurs et boissons servis au Refuge du Nid d'Aigle, à 2 412 m : la carte et les prix.",
+    },
     contact: {
       title: "Contact & Accès — Refuge du Nid d'Aigle",
       description:
@@ -40,6 +45,7 @@ const fr = {
   nav: {
     home: "Accueil",
     tarifs: "Tarifs & Réservation",
+    carte: "La carte",
     about: "À propos",
     contact: "Contact",
   },
@@ -162,6 +168,7 @@ const fr = {
         { label: "Douche", value: "Pas de douche" },
         { label: "Animaux", value: "Non acceptés pour les nuitées" },
       ],
+      carteLink: "Voir la carte du refuge →",
     },
     pricing: {
       eyebrow: "Grille tarifaire",
@@ -183,6 +190,16 @@ const fr = {
         { ref: "B", title: "Nuitée professionnels", detail: "Guides, AEM, gardiens", price: "18 €*" },
         { ref: "C", title: "Nuitée groupe scolaire", detail: "", price: "5 €" },
       ],
+    },
+  },
+
+  // Page « La carte » — le contenu (plats, boissons, prix) est dans src/data/carte.ts
+  carte: {
+    header: {
+      eyebrow: "La carte",
+      title: "À boire <em>&amp; à manger</em>.", // HTML
+      intro:
+        "Une pause à la journée ou une halte avant le Goûter : plats, douceurs et boissons servis au refuge.",
     },
   },
 

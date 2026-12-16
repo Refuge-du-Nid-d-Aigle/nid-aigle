@@ -18,11 +18,12 @@ export const defaultLang: Lang = "fr";
 /**
  * Slugs d'URL par page — communs aux deux langues (seul le préfixe /fr ou /en change).
  * La clé est l'identifiant interne stable ; la valeur est le segment d'URL (vide = accueil).
- *   home → /fr/        tarifs → /fr/rates
+ *   home → /fr/        tarifs → /fr/rates   carte → /fr/menu
  */
 export const routes = {
   home: "",
   tarifs: "rates",
+  carte: "menu",
   about: "about",
   contact: "contact",
 } as const;
